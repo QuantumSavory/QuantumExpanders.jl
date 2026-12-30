@@ -12,6 +12,7 @@ using QuantumClifford
 using QuantumClifford: Stabilizer, comm
 using QuantumClifford.ECC: DistanceMIPAlgorithm
 using LinearAlgebra
+using SparseArrays: sparse, blockdiag
 using Random
 using Random: AbstractRNG, GLOBAL_RNG, shuffle
 using Graphs
