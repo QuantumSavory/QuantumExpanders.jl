@@ -2,9 +2,14 @@
 
 # News
 
-Initial registered release of QuantumExpanders.jl.
+## [0.1.1] - 2026-12-29
+
+- Support Nemo 0.58 with Oscar 1.9.
+- Allow DocStringExtensions 0.10.
 
 ## [0.1.0] - 2026-9-21
+
+Initial registered release of QuantumExpanders.jl.
 
 - Add `QuantumTannerCode` for constructing explicit quantum Tanner codes from left-right Cayley complexes.
 - Add `QuantumTannerViaLeftRightActions` for constructing lifted quantum Tanner codes through commuting left and right group actions.
