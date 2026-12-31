@@ -1,0 +1,1 @@
+Make sure the yml files related to benchmarking are exactly in the same style as ResumableFunctions
