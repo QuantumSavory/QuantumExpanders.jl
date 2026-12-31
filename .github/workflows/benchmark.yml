@@ -19,7 +19,6 @@ jobs:
       - uses: MilesCranmer/AirspeedVelocity.jl@4b337e817bd175a1b2153b991989bfa305b49437 # action-v1
         with:
           julia-version: '1'
-          bench-on: ${{ github.event.pull_request.head.sha }}
           tune: 'false'
           # Use the same artifact for all PRs so only the comment workflow needs write access.
           job-summary: 'true'
